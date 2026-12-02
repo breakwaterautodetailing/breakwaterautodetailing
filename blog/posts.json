@@ -369,5 +369,17 @@
     "date": "2026-11-01",
     "date_display": "November 1, 2026",
     "file": "blog/2026-11-protect-your-car-shine-fall-south-florida"
+  },
+  {
+    "title": "Protect Your Car in South Florida's Winter Season",
+    "slug": "2026-12-protect-your-car-south-florida-winter-season",
+    "excerpt": "Discover how to safeguard your car against Florida's winter elements, with tips on UV protection, detailing, and more.",
+    "category": "Seasonal Guide",
+    "read_time": "8 min read",
+    "icon": "🚗",
+    "gradient": "grad-5",
+    "date": "2026-12-02",
+    "date_display": "December 2, 2026",
+    "file": "blog/2026-12-protect-your-car-south-florida-winter-season"
   }
 ]
